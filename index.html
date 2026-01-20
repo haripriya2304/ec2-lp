@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Understanding AWS EC2 - Cloud Computing Guide</title>
+    <meta name="description"
+        content="A simple guide to understanding Amazon Elastic Compute Cloud (EC2) concepts, benefits, and use cases.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="logo">CloudConcepts</div>
+            <nav>
+                <!-- Simple nav if needed, or just a placeholder for visual balance -->
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <h1>Understanding AWS EC2</h1>
+            <p>Elastic Compute Cloud (EC2) provides resizable computing capacity in the cloud. Think of it as a virtual
+                server that you can rent on demand.</p>
+        </div>
+    </section>
+
+    <!-- What is EC2 Section -->
+    <section id="what-is-ec2" class="section">
+        <div class="container content-block">
+            <h2>What is EC2?</h2>
+            <p><strong>Amazon EC2</strong> is a web service that offers secure, resizable compute capacity in the cloud.
+                It is designed to make web-scale cloud computing easier for developers.</p>
+            <p>Instead of buying physical hardware, you rent virtual machines known as <em>Instances</em>. You can
+                easily scale up or down based on your needs, paying only for the capacity you use.</p>
+        </div>
+    </section>
+
+    <!-- How EC2 Works Section -->
+    <section id="how-it-works" class="section bg-light">
+        <div class="container">
+            <h2>How EC2 Works</h2>
+            <div class="steps-grid">
+                <div class="step-card">
+                    <span class="step-number">1</span>
+                    <h3>Select an AMI</h3>
+                    <p>Choose an Amazon Machine Image (AMI) which is a template that contains the software configuration
+                        (OS, application server, and applications) needed to launch your instance.</p>
+                </div>
+                <div class="step-card">
+                    <span class="step-number">2</span>
+                    <h3>Configure Instance</h3>
+                    <p>Select your instance type (CPU, memory, storage) based on your workload requirements. Configure
+                        security groups to control inbound and outbound traffic.</p>
+                </div>
+                <div class="step-card">
+                    <span class="step-number">3</span>
+                    <h3>Launch & Connect</h3>
+                    <p>Launch the instance into a virtual network. Once running, you can connect to it securely using
+                        SSH (Linux) or RDP (Windows) to manage your server.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Common Use Cases Section -->
+    <section id="use-cases" class="section">
+        <div class="container">
+            <h2>Common Use Cases</h2>
+            <div class="grid-cards">
+                <div class="card">
+                    <h3>Hosting Websites</h3>
+                    <p>Host dynamic websites and web applications reliably. This simple page you are viewing could be
+                        hosted on a small EC2 instance.</p>
+                </div>
+                <div class="card">
+                    <h3>Application Servers</h3>
+                    <p>Run complex backend applications, API servers, and databases with full control over the operating
+                        system.</p>
+                </div>
+                <div class="card">
+                    <h3>Development & Testing</h3>
+                    <p>Spin up environments for testing new code and shut them down when finished to save costs.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section id="benefits" class="section bg-light">
+        <div class="container">
+            <h2>Key Benefits</h2>
+            <div class="benefits-list">
+                <div class="benefit-item">
+                    <div class="benefit-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline>
+                        </svg>
+                    </div>
+                    <h3>Elastic Scalability</h3>
+                    <p>Increase or decrease capacity within minutes, not hours or days. You can commission one,
+                        hundreds, or even thousands of server instances simultaneously.</p>
+                </div>
+                <div class="benefit-item">
+                    <div class="benefit-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                            <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+                        </svg>
+                    </div>
+                    <h3>Complete Control</h3>
+                    <p>You have root access to each one of your instances, allowing you to interact with them as you
+                        would any machine. You can stop and start instances while retaining the data on your boot
+                        partition.</p>
+                </div>
+                <div class="benefit-item">
+                    <div class="benefit-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <line x1="12" y1="1" x2="12" y2="23"></line>
+                            <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path>
+                        </svg>
+                    </div>
+                    <h3>Cost Effective</h3>
+                    <p>You pay only for the compute time you actually consume. This allows you to scale out as your
+                        needs grow and scale in to save money.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>This is an educational concept page.</p>
+        </div>
+    </footer>
+
+</body>
+
+</html>
